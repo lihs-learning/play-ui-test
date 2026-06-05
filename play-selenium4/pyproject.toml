@@ -1,0 +1,20 @@
+[project]
+name = "play-selenium4"
+version = "0.1.0"
+description = "Selenium 4 + SeleniumBase UI Test Playground"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aircv>=1.4.6",
+    "allure-pytest>=2.13.0",
+    "numpy>=1.26",
+    "opencv-python>=4.8.0",
+    "pytest>=8.0",
+    "selenium>=4.15.0",
+    "seleniumbase>=4.27.0",
+    "webdriver-manager>=4.0.0",
+]
+
+[tool.pytest]
+testpaths = ["testcases"]
+python_files = ["test*[0-9]_*.py"]

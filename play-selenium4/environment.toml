@@ -1,0 +1,40 @@
+[chrome-driver]
+# Use the `path` driver if set, and will skip auto download driver.
+# path = "./drivers/chromedriver/mac64/116.0.5845/chromedriver"
+
+# If leave `version` empty, will auto download the latest version driver.
+# So it's required if testing electron app and not specify `path`.
+# version = "148"
+
+# Optional, only work for auto download driver
+# The default values could be found at https://github.com/SergeyPirogov/webdriver_manager
+cache-days = 365
+download-path = "./browser-drivers"
+
+# Old driver download URLs
+# download-url = "https://registry.npmmirror.com/-/binary/chromedriver"
+# latest-release-url = "https://registry.npmmirror.com/-/binary/chromedriver/LATEST_RELEASE"
+
+[chrome-driver.options]
+argument = [
+    # such as
+    # "window-size=1920,1080"
+    # "--incognito"
+    # these below args will reduce UI lagging in some cases:
+    # "--disable-gpu",
+    # "--no-sandbox",
+    # "--disable-dev-shm-usage",
+]
+experimental-option = [
+    # such as
+    # { name = "excludeSwitches", value = ["enable-automation"] }
+]
+
+[app]
+# binary-path = """
+# /path/to\
+# /Electron Like.app/Contents/MacOS/Electron Like"""
+# debugger-address = "127.0.0.1:9222"
+
+[cache-path]
+logs = "./logs"

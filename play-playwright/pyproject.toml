@@ -1,0 +1,18 @@
+[project]
+name = "play-playwright"
+version = "0.0.0"
+description = "Workspace root"
+requires-python = ">=3.10"
+
+[tool.uv.workspace]
+members = ["packages/*"]
+
+[tool.uv.sources]
+pw-helper = { workspace = true }
+pw-demo = { workspace = true }
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0",
+    "pytest-cov[all]",
+]
